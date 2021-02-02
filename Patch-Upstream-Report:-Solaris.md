@@ -9,13 +9,13 @@ Note: as of [580ff616](https://github.com/ksh93/ksh/commit/580ff616) it is no lo
 NOT APPLICABLE (file not part of 93u+m; we do not maintain the extra AST utilities)    
     
 [015-solaris_alias.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/015-solaris_alias.patch)    
-NOT APPLIED; Solaris-specific support for /usr/bin/alias    
+*NOT APPLIED; Solaris-specific support for /usr/bin/alias*    
     
 [020-CR6919590.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/020-CR6919590.patch)    
 APPLIED in [74b41621](https://github.com/ksh93/ksh/commit/74b41621)    
     
 [035-CR7036535.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/035-CR7036535.patch)    
-NOT APPLIED; I don’t see why using memcmp(3) is wrong here, and patch is marked as Solaris-specific…    
+*NOT APPLIED; I don’t see why using memcmp(3) is wrong here, and patch is marked as Solaris-specific…*    
     
 [040-CRXXX_Error_Catalog.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/040-CRXXX_Error_Catalog.patch)    
 NOT APPLICABLE (file not part of 93u+m; we do not maintain the extra AST utilities)    
@@ -30,7 +30,7 @@ APPLIED in [e03c010c](https://github.com/ksh93/ksh/commit/e03c010c)
 APPLIED in [c69bf543](https://github.com/ksh93/ksh/commit/c69bf543)    
     
 [060-CR7065900.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/060-CR7065900.patch)    
-NOT APPLIED; Solaris-specific configuration change (removes sleep builtin).    
+*NOT APPLIED; Solaris-specific configuration change (removes sleep builtin).*    
     
 [065-CR7110983.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/065-CR7110983.patch)    
 APPLIED in [e20db012](https://github.com/ksh93/ksh/commit/e20db012)    
@@ -39,10 +39,10 @@ APPLIED in [e20db012](https://github.com/ksh93/ksh/commit/e20db012)
 APPLIED in [54c4e942](https://github.com/ksh93/ksh/commit/54c4e942)    
     
 [080-CR7057565.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/080-CR7057565.patch)    
-NOT APPLIED; this enables SHOPT_P_SUID, which looks like a Solaris-specific default configuration change.    
+*NOT APPLIED; this enables SHOPT_P_SUID, which looks like a Solaris-specific default configuration change.*    
     
 [100-CR6964621.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/100-CR6964621.patch)    
-NOT APPLIED; tagged as Solaris-specific. Does not currently apply cleanly due to code changes/cleanups. Also, this introduces so many file descriptor validations that I’d be concerned about a possible performance regression. 93u+m has fixed several related bugs with patches from Red Hat, et al. Please check if any of the Solaris bug(s) associated with this patch are still reproducible. (See also 120-CR7089799.patch)    
+*NOT APPLIED; tagged as Solaris-specific. Does not currently apply cleanly due to code changes/cleanups. Also, this introduces so many file descriptor validations that I’d be concerned about a possible performance regression. 93u+m has fixed several related bugs with patches from Red Hat, et al. Please check if any of the Solaris bug(s) associated with this patch are still reproducible. (See also 120-CR7089799.patch)*    
     
 [105-CR7032068.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/105-CR7032068.patch)    
 APPLIED in [096f46ee](https://github.com/ksh93/ksh/commit/096f46ee)    
@@ -54,7 +54,7 @@ APPLIED in [3f150672](https://github.com/ksh93/ksh/commit/3f150672)
 APPLIED in [bae02c39](https://github.com/ksh93/ksh/commit/bae02c39)    
     
 [120-CR7089799.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/120-CR7089799.patch)    
-NOT APPLIED; see 100-CR6964621.patch (this appears to be a continuation of that).    
+*NOT APPLIED; see 100-CR6964621.patch (this appears to be a continuation of that).*    
     
 [125-CR6917338.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/125-CR6917338.patch)    
 APPLIED in [a8f6d6b8](https://github.com/ksh93/ksh/commit/a8f6d6b8)    
@@ -75,7 +75,7 @@ APPLIED in [aa7713c2](https://github.com/ksh93/ksh/commit/aa7713c2), [8e8ff5f6](
 APPLIED in [aa7713c2](https://github.com/ksh93/ksh/commit/aa7713c2)    
     
 [165-CR7186440_ksh93_disable_predictive_editing.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/165-CR7186440_ksh93_disable_predictive_editing.patch)    
-NOT APPLIED; this disables SHOPT_EDPREDICT, which looks like a Solaris-specific default configuration change. However, please note that commit [db5621db](https://github.com/ksh93/ksh/commit/db5621db) (fix editor prediction code garbling input; patch from OpenSUSE) may have fixed the bug that prompted you to disable this.    
+*NOT APPLIED; this disables SHOPT_EDPREDICT, which looks like a Solaris-specific default configuration change. However, please note that commit [db5621db](https://github.com/ksh93/ksh/commit/db5621db) (fix editor prediction code garbling input; patch from OpenSUSE) may have fixed the bug that prompted you to disable this.*    
     
 [180-Bug15808407.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/180-Bug15808407.patch)    
 Not applicable; obsoleted by [3654ee73](https://github.com/ksh93/ksh/commit/3654ee73) (since the buggy nv_shell() function is gone, shp is never invalid)    
@@ -93,7 +93,7 @@ APPLIED in [1de20d65](https://github.com/ksh93/ksh/commit/1de20d65)
 FIXED in [86fc4c6d](https://github.com/ksh93/ksh/commit/86fc4c6d) (code changed; patch not applicable)    
     
 [205-17851169.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/205-17851169.patch)    
-I don’t think this is applicable to 93u+m. Please check whether the bug associated with this patch can still be reproduced in 93u+m (presumably that’s 17851169 as per the patch file name).    
+*NOT APPLIED; I don’t think this is applicable to 93u+m. Please check whether the bug associated with this patch can still be reproduced in 93u+m (presumably that’s 17851169 as per the patch file name).*    
     
 [210-Bug15993811.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/210-Bug15993811.patch)    
 APPLIED in [ad9ea0ba](https://github.com/ksh93/ksh/commit/ad9ea0ba)    
@@ -108,10 +108,10 @@ APPLIED in [88e8fa67](https://github.com/ksh93/ksh/commit/88e8fa67) (replacing R
 APPLIED in [02a14ff9](https://github.com/ksh93/ksh/commit/02a14ff9)    
     
 [225-17817727.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/225-17817727.patch)    
-NOT APPLIED. This changes the overflow behaviour of bitwise left-shift and right-shift operators in a way that is inconsistent with all other shells (mksh, bash, dash, yash, zsh). They all wrap around and so does ksh93 before this patch; with the patch, any shift overflow (e.g. $((1<<128)), $((1<<129)), etc.) yields zero. Before I apply this I need to see a concrete and convincing reason why the old behaviour is a problem and the new behaviour is better.    
+*NOT APPLIED. This changes the overflow behaviour of bitwise left-shift and right-shift operators in a way that is inconsistent with all other shells (mksh, bash, dash, yash, zsh). They all wrap around and so does ksh93 before this patch; with the patch, any shift overflow (e.g. $((1<<128)), $((1<<129)), etc.) yields zero. Before I apply this I need to see a concrete and convincing reason why the old behaviour is a problem and the new behaviour is better.*    
     
 [230-18229654.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/230-18229654.patch)    
-NOT APPLIED. Causes the ‘alarm’ builtin regression test in builtins.sh to hang on FreeBSD. Please check whether the relevant Solaris bug is still reproducible on 93u+mq on Solaris; the fix applied in [18b3f4aa](https://github.com/ksh93/ksh/commit/18b3f4aa) might have rendered this patch redundant.    
+*NOT APPLIED. Causes the ‘alarm’ builtin regression test in builtins.sh to hang on FreeBSD. Please check whether the relevant Solaris bug is still reproducible on 93u+mq on Solaris; the fix applied in [18b3f4aa](https://github.com/ksh93/ksh/commit/18b3f4aa) might have rendered this patch redundant.*    
     
 [235-19907453.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/235-19907453.patch)    
 APPLIED in [66c955bc](https://github.com/ksh93/ksh/commit/66c955bc) (Red Hat patch, which is identical)    
@@ -122,12 +122,12 @@ APPLIED in [3f38f8a2](https://github.com/ksh93/ksh/commit/3f38f8a2)
     
 [245-22550551.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/245-22550551.patch)    
 22550551 ksh dumps core in tc_ibtools testsuite run during OFUV testing    
-NOT APPLIED. Causes regression with obtaining the exit status from a background job:
+*NOT APPLIED. Causes regression with obtaining the exit status from a background job:*
 ````
 $ bin/shtests -p subshell
 	subshell.sh[533]: exit status from subshells not being preserved (expected 12, got 127)
 ````
-Before I try to fix that, please check whether bug [22550551](https://github.com/ksh93/ksh/commit/22550551) is still reproducible on current 93u+m code.    
+*Before I try to fix that, please check whether bug [22550551](https://github.com/ksh93/ksh/commit/22550551) is still reproducible on current 93u+m code.*    
     
 [250-22561374.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/250-22561374.patch)    
 22561374 export in a subshell visible in another subshell    
@@ -160,7 +160,7 @@ APPLIED in [17ebfbf6](https://github.com/ksh93/ksh/commit/17ebfbf6)
     
 [281-15811478.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/281-15811478.patch)    
 15811478 ksh93 RUNPATH and RPATH seem to be set to $ORIGIN/../lib    
-NOT APPLIED (Solaris-specific compile patch).    
+*NOT APPLIED (Solaris-specific compile patch).*    
     
 [285-30771135.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/285-30771135.patch)    
 30771135 Reworked fix for [27346819](https://github.com/ksh93/ksh/commit/27346819) - Unable to hold the return value …    
@@ -172,7 +172,7 @@ FIXED by a Red Hat patch in [593a5a8b](https://github.com/ksh93/ksh/commit/593a5
     
 [300-30943573.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/300-30943573.patch)    
 30943573 some ksh93 integer operations return floating point numbers    
-NOT APPLIED. Seems Solaris-specific at first glance. Is there a reason why this should be upstreamed? Is a reproducer available for the bug that this fixes?    
+*NOT APPLIED. Seems Solaris-specific at first glance. Is there a reason why this should be upstreamed? Is a reproducer available for the bug that this fixes?*    
     
 [310-mamake-chunksize.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/310-mamake-chunksize.patch)    
 31123523 Workaround mamake crash during the build of ksh93.    
