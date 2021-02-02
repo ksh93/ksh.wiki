@@ -49,7 +49,7 @@ DONE: [a8f6d6b8](https://github.com/ksh93/ksh/commit/a8f6d6b8)
 > - Fix a memory leak while creating subshells    
 > Resolves: #1324990    
     
-private bug (you should have access): https://bugzilla.redhat.com/1324990    
+private bug: https://bugzilla.redhat.com/1324990    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-subshell-leak.patch    
 DONE: [361fe1fc](https://github.com/ksh93/ksh/commit/361fe1fc), [99065353](https://github.com/ksh93/ksh/commit/99065353)
 
@@ -113,7 +113,7 @@ DONE: [7afb30e1](https://github.com/ksh93/ksh/commit/7afb30e1)
 > * Fri Apr 03 2015 Michal Hlavinka <mhlavink@redhat.com> - 20120801-28    
 > - using trap DEBUG could cause segmentation fault (#1200534)    
     
-private bug (you should have access): https://bugzilla.redhat.com/1200534    
+private bug: https://bugzilla.redhat.com/1200534    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20140801-arraylen.patch    
 DONE: [bb15f7fb](https://github.com/ksh93/ksh/commit/bb15f7fb)
 
@@ -160,7 +160,7 @@ DONE: [18b3f4aa](https://github.com/ksh93/ksh/commit/18b3f4aa)
 > - cd to directory without execution permission can't fail silently    
 > (#1160923)    
     
-private bug (you should have access): https://bugzilla.redhat.com/1160923    
+private bug: https://bugzilla.redhat.com/1160923    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-noexeccdfix.patch    
 (on cold ice) new ‘cd’ (#5/5)
 
@@ -259,7 +259,7 @@ DUPE: [ce68e1be](https://github.com/ksh93/ksh/commit/ce68e1be)
 > - do not crash when unsetting running function from another one    
 > (#1105138)    
     
-private bug (you should have access): https://bugzilla.redhat.com/1105138    
+private bug: https://bugzilla.redhat.com/1105138    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-fununset.patch    
 DONE (better): [b7932e87](https://github.com/ksh93/ksh/commit/b7932e87), [c382cea1](https://github.com/ksh93/ksh/commit/c382cea1)
 
@@ -285,7 +285,7 @@ DONE: [352e68da](https://github.com/ksh93/ksh/commit/352e68da)
 
 > - fix argv rewrite (#1047506)    
     
-private bug (you should have access): https://bugzilla.redhat.com/1047506    
+private bug: https://bugzilla.redhat.com/1047506    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-argvfix.patch    
 DONE (better): [cefe087d](https://github.com/ksh93/ksh/commit/cefe087d), [159fb9ee](https://github.com/ksh93/ksh/commit/159fb9ee)
 
@@ -293,7 +293,7 @@ DONE (better): [cefe087d](https://github.com/ksh93/ksh/commit/cefe087d), [159fb9
 
 > - fix brace expansion on/off (#1078698)    
     
-private bug (you should have access): https://bugzilla.redhat.com/1078698    
+private bug: https://bugzilla.redhat.com/1078698    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20140301-fikspand.patch    
 DONE: [a14d17c0](https://github.com/ksh93/ksh/commit/a14d17c0)
 
@@ -301,7 +301,7 @@ DONE: [a14d17c0](https://github.com/ksh93/ksh/commit/a14d17c0)
 
 > - fix incorrect rounding of numsers 0.5 < |x| <1.0 in printf (#1070350)    
     
-private bug (you should have access): https://bugzilla.redhat.com/1070350    
+private bug: https://bugzilla.redhat.com/1070350    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-roundit.patch    
 DONE much better by hyenias: [d7c90ead](https://github.com/ksh93/ksh/commit/d7c90ead)
 
@@ -310,7 +310,7 @@ DONE much better by hyenias: [d7c90ead](https://github.com/ksh93/ksh/commit/d7c9
 > - fix parser errors related to the end of the here-document marker    
 > (#1036931)    
     
-private bug (you should have access): https://bugzilla.redhat.com/1036931    
+private bug: https://bugzilla.redhat.com/1036931    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-heresub.patch    
 DONE: [6e515f1d](https://github.com/ksh93/ksh/commit/6e515f1d)
 
@@ -319,7 +319,7 @@ DONE: [6e515f1d](https://github.com/ksh93/ksh/commit/6e515f1d)
 > - ksh hangs when command substitution fills out the pipe buffer    
 > (#1062296)    
     
-private bug (you should have access): https://bugzilla.redhat.com/1062296    
+private bug: https://bugzilla.redhat.com/1062296    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20140415-hokaido.patch    
 DONE: [4ce486a7](https://github.com/ksh93/ksh/commit/4ce486a7)
 
@@ -328,7 +328,7 @@ DONE: [4ce486a7](https://github.com/ksh93/ksh/commit/4ce486a7)
 > - using typeset -l with a restricted variabled caused segmentation    
 > fault (#1083713)    
     
-private bug (you should have access): https://bugzilla.redhat.com/1083713    
+private bug: https://bugzilla.redhat.com/1083713    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-tpstl.patch    
 DONE: [3654ee73](https://github.com/ksh93/ksh/commit/3654ee73)
 
@@ -354,7 +354,7 @@ REJECTED: The original documentation is correct and the patch is wrong.
 > * Tue May 13 2014 Michal Hlavinka <mhlavink@redhat.com> - 20120801-15    
 > - fix segfault in job list code (#825520)    
     
-private bug (you should have access): https://bugzilla.redhat.com/825520    
+private bug: https://bugzilla.redhat.com/825520    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-crash.patch    
 DONE: [ce68e1be](https://github.com/ksh93/ksh/commit/ce68e1be)
 
@@ -364,7 +364,7 @@ DONE: [ce68e1be](https://github.com/ksh93/ksh/commit/ce68e1be)
 > - reading a file via command substitution did not work when any of stdin,    
 > stdout or stderr were closed (#1066589)    
     
-private bug (you should have access): https://bugzilla.redhat.com/1066589    
+private bug: https://bugzilla.redhat.com/1066589    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-filecomsubst.patch    
 DONE: [fe6d0903](https://github.com/ksh93/ksh/commit/fe6d0903)
 
@@ -373,7 +373,7 @@ DONE: [fe6d0903](https://github.com/ksh93/ksh/commit/fe6d0903)
 > * Wed Jan 22 2014 Michal Hlavinka <mhlavink@redhat.com> - 20120801-13    
 > - fix memory leak (#1036470)    
     
-private bug (you should have access): https://bugzilla.redhat.com/1036470    
+private bug: https://bugzilla.redhat.com/1036470    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-memlik3.patch    
 DONE: [461a1aeb](https://github.com/ksh93/ksh/commit/461a1aeb)
 
@@ -384,7 +384,7 @@ DONE: [461a1aeb](https://github.com/ksh93/ksh/commit/461a1aeb)
 > * Fri Jan 10 2014 Michal Hlavinka <mhlavink@redhat.com> - 20120801-11    
 > - standard error output could get misdirected (#1036802)    
     
-private bug (you should have access): https://bugzilla.redhat.com/1036802    
+private bug: https://bugzilla.redhat.com/1036802    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-fd2lost.patch    
 DONE: [970069a6](https://github.com/ksh93/ksh/commit/970069a6)
 
@@ -429,7 +429,7 @@ REJECTED. Cannot reproduce on CentOS. I’m not going to disable -o multiline by
 > * Tue Sep 24 2013 Michal Hlavinka <mhlavink@redhat.com> - 20120801-9    
 > - ctrl-c during read did not kill job group (#960034)    
     
-private bug (you should have access): https://bugzilla.redhat.com/960034    
+private bug: https://bugzilla.redhat.com/960034    
 patched by (patch of patch): https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-kshmfix.patch    
 (DUPE) DONE: [7e5fd3e9](https://github.com/ksh93/ksh/commit/7e5fd3e9)
 
@@ -447,7 +447,7 @@ DONE (differently) in [778b3da7](https://github.com/ksh93/ksh/commit/778b3da7)
 > * Tue Aug 13 2013 Michal Hlavinka <mhlavink@redhat.com> - 20120801-7    
 > - fix command substitution in pipelines (#994241)    
     
-private bug (you should have access): https://bugzilla.redhat.com/994251    
+private bug: https://bugzilla.redhat.com/994251    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-macro.patch    
 [Martijn says: This patch doesn’t fix this bug shown in 994251 - it causes it! What it fixes is a bug with command substitutions in here-documents. This bug is actually fixed by ksh-20120801-fd2lost.patch which in the .spec is associated with rhbz#1048272 (which is still closed to me).]    
 DONE: [970069a6](https://github.com/ksh93/ksh/commit/970069a6)
@@ -466,7 +466,7 @@ spec-file only change (no-op for upstream)
 > * Mon Jul 22 2013 Michal Hlavinka <mhlavink@redhat.com> - 20120801-4    
 > - fix two memory leaks (#982142)    
     
-private bug (you should have access): https://bugzilla.redhat.com/982142    
+private bug: https://bugzilla.redhat.com/982142    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-mlikfiks.patch    
 DONE: [fe20311f](https://github.com/ksh93/ksh/commit/fe20311f), [0d3bedd6](https://github.com/ksh93/ksh/commit/0d3bedd6)
 
@@ -475,7 +475,7 @@ DONE: [fe20311f](https://github.com/ksh93/ksh/commit/fe20311f), [0d3bedd6](https
 > * Thu Jul 11 2013 Michal Hlavinka <mhlavink@redhat.com> - 20120801-3    
 > - assigment to right justified variables did not work correctly (#903750)    
     
-private bug (you should have access): https://bugzilla.redhat.com/903750    
+private bug: https://bugzilla.redhat.com/903750    
 DONE: [73038247](https://github.com/ksh93/ksh/commit/73038247) (regress test only)
 
 ----
@@ -483,7 +483,7 @@ DONE: [73038247](https://github.com/ksh93/ksh/commit/73038247) (regress test onl
 > * Mon Jul 08 2013 Michal Hlavinka <mhlavink@redhat.com> - 20120801-2    
 > - fix overflow in subshell loop (#858263)    
     
-private bug (you should have access): https://bugzilla.redhat.com/858263    
+private bug: https://bugzilla.redhat.com/858263    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20130628-longer.patch    
 DONE: [05ac1dbb](https://github.com/ksh93/ksh/commit/05ac1dbb) (modified, extended with stack fix)
 
@@ -499,7 +499,7 @@ NOT APPLIED (just .kshrc, is irrelevant)
 
 > - ksh -m did not turn monitor mode on (#960034)    
     
-private bug (you should have access): https://bugzilla.redhat.com/960034    
+private bug: https://bugzilla.redhat.com/960034    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-kshmfix.patch    
 DONE: [7e5fd3e9](https://github.com/ksh93/ksh/commit/7e5fd3e9)
 
@@ -516,7 +516,7 @@ DONE: [66c955bc](https://github.com/ksh93/ksh/commit/66c955bc)
 > * Thu Jul 04 2013 Michal Hlavinka <mhlavink@redhat.com> - 20120801-1    
 > - updated to 20120801, fixes (#840568)    
     
-private bug (you should have access): https://bugzilla.redhat.com/840568    
+private bug: https://bugzilla.redhat.com/840568    
 related patches:    
 *   https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-rmdirfix.patch    
     (on cold ice) new ‘cd’ (#1/5)    
@@ -534,6 +534,6 @@ related patches:
 
 > - fix several memory leaks (#921455)    
     
-private bug (you should have access): https://bugzilla.redhat.com/921455    
+private bug: https://bugzilla.redhat.com/921455    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-memlik.patch    
 DONE: [05683ec7](https://github.com/ksh93/ksh/commit/05683ec7)    
