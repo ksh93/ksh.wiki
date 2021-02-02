@@ -2,7 +2,7 @@ Here are the [patches from Solaris](https://github.com/oracle/solaris-userland/t
 
     
 [005-compiler.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/005-compiler.patch)    
-APPLIED/CHANGED in [4e67234a](https://github.com/ksh93/ksh/commit/4e67234a), 68a6f9a6, 580ff616    
+APPLIED/CHANGED in [4e67234a](https://github.com/ksh93/ksh/commit/4e67234a), [68a6f9a6](https://github.com/ksh93/ksh/commit/68a6f9a6), [580ff616](https://github.com/ksh93/ksh/commit/580ff616)    
 Note: as of [580ff616](https://github.com/ksh93/ksh/commit/580ff616) it is no longer needed to pass the -D_XPG6 compiler flag as _XPG6 is defined automatically in the headers via src/lib/libast/features/common. This also works when compiling with gcc.    
     
 [010-path_utmp.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/010-path_utmp.patch)    
@@ -69,7 +69,7 @@ APPLIED in [ba4989d9](https://github.com/ksh93/ksh/commit/ba4989d9)
 APPLIED in [37637ab6](https://github.com/ksh93/ksh/commit/37637ab6)    
     
 [150-CR7168611.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/150-CR7168611.patch)    
-APPLIED in [aa7713c2](https://github.com/ksh93/ksh/commit/aa7713c2), 8e8ff5f6    
+APPLIED in [aa7713c2](https://github.com/ksh93/ksh/commit/aa7713c2), [8e8ff5f6](https://github.com/ksh93/ksh/commit/8e8ff5f6)    
     
 [160-CR7175995.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/160-CR7175995.patch)    
 APPLIED in [aa7713c2](https://github.com/ksh93/ksh/commit/aa7713c2)    
@@ -93,7 +93,7 @@ APPLIED in [1de20d65](https://github.com/ksh93/ksh/commit/1de20d65)
 FIXED in [86fc4c6d](https://github.com/ksh93/ksh/commit/86fc4c6d) (code changed; patch not applicable)    
     
 [205-17851169.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/205-17851169.patch)    
-I don’t think this is applicable to 93u+m. Please check whether the bug associated with this patch can still be reproduced in 93u+m (presumably that’s [17851169](https://github.com/ksh93/ksh/commit/17851169) as per the patch file name).    
+I don’t think this is applicable to 93u+m. Please check whether the bug associated with this patch can still be reproduced in 93u+m (presumably that’s 17851169 as per the patch file name).    
     
 [210-Bug15993811.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/210-Bug15993811.patch)    
 APPLIED in [ad9ea0ba](https://github.com/ksh93/ksh/commit/ad9ea0ba)    
@@ -102,7 +102,7 @@ APPLIED in [ad9ea0ba](https://github.com/ksh93/ksh/commit/ad9ea0ba)
 APPLIED in [a3ccff6c](https://github.com/ksh93/ksh/commit/a3ccff6c)    
     
 [215-17777549.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/215-17777549.patch)    
-APPLIED in [88e8fa67](https://github.com/ksh93/ksh/commit/88e8fa67) (replacing Red Hat version in ff358f34)    
+APPLIED in [88e8fa67](https://github.com/ksh93/ksh/commit/88e8fa67) (replacing Red Hat version in [ff358f34](https://github.com/ksh93/ksh/commit/ff358f34))    
     
 [220-17699248.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/220-17699248.patch)    
 APPLIED in [02a14ff9](https://github.com/ksh93/ksh/commit/02a14ff9)    
@@ -117,14 +117,16 @@ NOT APPLIED. Causes the ‘alarm’ builtin regression test in builtins.sh to ha
 APPLIED in [66c955bc](https://github.com/ksh93/ksh/commit/66c955bc) (Red Hat patch, which is identical)    
     
 [240-22461939.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/240-22461939.patch)    
-22461939 ksh93 [20120801](https://github.com/ksh93/ksh/commit/20120801) version core dumps with Asian characters input    
+22461939 ksh93 20120801 version core dumps with Asian characters input    
 APPLIED in [3f38f8a2](https://github.com/ksh93/ksh/commit/3f38f8a2)    
     
 [245-22550551.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/245-22550551.patch)    
 22550551 ksh dumps core in tc_ibtools testsuite run during OFUV testing    
-NOT APPLIED. Causes regression with obtaining the exit status from a background job:    
-$ bin/shtests -p subshell    
-	subshell.sh[533]: exit status from subshells not being preserved (expected 12, got 127)    
+NOT APPLIED. Causes regression with obtaining the exit status from a background job:
+````
+$ bin/shtests -p subshell
+	subshell.sh[533]: exit status from subshells not being preserved (expected 12, got 127)
+````
 Before I try to fix that, please check whether bug [22550551](https://github.com/ksh93/ksh/commit/22550551) is still reproducible on current 93u+m code.    
     
 [250-22561374.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/250-22561374.patch)    
@@ -182,7 +184,7 @@ APPLIED in [7d2bb8fd](https://github.com/ksh93/ksh/commit/7d2bb8fd)
     
 [320-24743179.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/320-24743179.patch)    
 24743179 ksh93u+ printf missing trailing quotes in multibyte locales    
-Not applicable; already fixed. Your comment may claim you developed the fix in-house, but it looks likely that it was based on my earlier detective work in [300cd199](https://github.com/ksh93/ksh/commit/300cd199), just tweaked to make it less clear what it does ;-). See: https://github.com/ksh93/ksh/issues/5    
+Not applicable; already fixed in [300cd199](https://github.com/ksh93/ksh/commit/300cd199). See: https://github.com/ksh93/ksh/issues/5    
     
 [325-30910531.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/325-30910531.patch)    
 30910531 Shell behavior issues while using wild card characters    
