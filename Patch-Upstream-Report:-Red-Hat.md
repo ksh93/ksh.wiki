@@ -156,6 +156,8 @@ DONE: [18b3f4aa](https://github.com/ksh93/ksh/commit/18b3f4aa)
 
 ----
 
+<em>
+
 > * Thu Feb 12 2015 Michal Hlavinka <mhlavink@redhat.com> - 20120801-24    
 > - cd to directory without execution permission can't fail silently    
 > (#1160923)    
@@ -163,6 +165,8 @@ DONE: [18b3f4aa](https://github.com/ksh93/ksh/commit/18b3f4aa)
 private bug: https://bugzilla.redhat.com/1160923    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-noexeccdfix.patch    
 (on cold ice) new ‘cd’ (#5/5)
+
+</em>
 
 ----
 
@@ -229,12 +233,16 @@ DONE: [7e6bbf85](https://github.com/ksh93/ksh/commit/7e6bbf85)
 
 ----
 
+<em>
+
 > * Wed Aug 27 2014 Michal Hlavinka <mhlavink@redhat.com> - 20120801-19    
 > - cd builtin could break IO redirection (#1133582)    
     
 public bug: https://bugzilla.redhat.com/1133582    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20130613-cdfix4.patch    
 (on cold ice) new ‘cd’ (#4/5)
+
+</em>
 
 ----
 
@@ -265,12 +273,16 @@ DONE (better): [b7932e87](https://github.com/ksh93/ksh/commit/b7932e87), [c382ce
 
 ----
 
+<em>
+
 > - should report an error when trying to cd into directory without    
 > execution bit (#1102627)    
     
 public bug: https://bugzilla.redhat.com/1102627    
 patched by: √https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-cdfix3.patch    
 (on cold ice) new ‘cd’ (#3/5)
+
+</em>
 
 ----
 
@@ -334,20 +346,26 @@ DONE: [3654ee73](https://github.com/ksh93/ksh/commit/3654ee73)
 
 ----
 
+<strong>
+
 > - ksh stopped on read when monitor mode was enabled (#1023109)    
     
 public bug: https://bugzilla.redhat.com/1023109    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-mtty.patch    
-Martijn says: I can’t reproduce this bug (on any ksh version), and the fix looks dodgy.    
+NOT APPLIED. Martijn says: I can’t reproduce this bug (on any ksh version), and the fix looks dodgy.    
 It falls back to getpid() to set a process group ID. Should that not be getpgrp()?
+</strong>
 
 ----
+
+<strong>
 
 > - monitor mode was documented incorrectly (#1019334)    
     
 public bug: https://bugzilla.redhat.com/1019334    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-manfix4.patch    
 REJECTED: The original documentation is correct and the patch is wrong.
+</strong>
 
 ----
 
@@ -390,6 +408,8 @@ DONE: [970069a6](https://github.com/ksh93/ksh/commit/970069a6)
 
 ----
 
+<strong>
+
 > * Wed Oct 16 2013 Michal Hlavinka <mhlavink@redhat.com> - 20120801-10    
 > - ksh sometimes wrote wrong byte sequence to terminal when vi editing    
 > mode was used (#1016611)    
@@ -423,6 +443,7 @@ reproducer used by QE:
     => PASSED    
     
 REJECTED. Cannot reproduce on CentOS. I’m not going to disable -o multiline by default.
+</strong>
 
 ----
 
@@ -518,15 +539,15 @@ DONE: [66c955bc](https://github.com/ksh93/ksh/commit/66c955bc)
     
 private bug: https://bugzilla.redhat.com/840568    
 related patches:    
-*   https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-rmdirfix.patch    
-    (on cold ice) new ‘cd’ (#1/5)    
+*   <em>https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-rmdirfix.patch    
+    (on cold ice) new ‘cd’ (#1/5)</em>    
 *   https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-cdfix.patch    
     DONE (differently): [bb4745e8](https://github.com/ksh93/ksh/commit/bb4745e8)    
-*   https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-cdfix2.patch    
-    (on cold ice) new ‘cd’ (#2/5)    
-*   https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-tabfix.patch    
+*   <em>https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-cdfix2.patch    
+    (on cold ice) new ‘cd’ (#2/5)</em>    
+*   <strong> https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-tabfix.patch    
     REJECTED: breaks continued tab file listing at 3rd element.    
-    This fixes https://bugzilla.redhat.com/889745 but a better fix is necessary.    
+    This fixes https://bugzilla.redhat.com/889745 but a better fix is necessary.</strong>    
 *   https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20130214-fixkill.patch    
     DONE: [ff358f34](https://github.com/ksh93/ksh/commit/ff358f34), [88e8fa67](https://github.com/ksh93/ksh/commit/88e8fa67)
 
