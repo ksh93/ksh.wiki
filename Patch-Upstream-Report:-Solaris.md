@@ -127,7 +127,7 @@ APPLIED in [3f38f8a2](https://github.com/ksh93/ksh/commit/3f38f8a2)
 $ bin/shtests -p subshell
 	subshell.sh[533]: exit status from subshells not being preserved (expected 12, got 127)
 ````
-*Before I try to fix that, please check whether bug [22550551](https://github.com/ksh93/ksh/commit/22550551) is still reproducible on current 93u+m code.*    
+*Before I try to fix that, please check whether bug 22550551 is still reproducible on current 93u+m code.*    
     
 [250-22561374.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/250-22561374.patch)    
 22561374 export in a subshell visible in another subshell    
