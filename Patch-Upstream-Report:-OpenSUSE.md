@@ -62,7 +62,7 @@ The following have NOT been upstreamed, because:
   Your .spec applies this patch conditionally so it should not be upstreamed.    
   Note that the race condition with vfork() or posix_spawn() is fixed by using    
   fork() if job control is enabled.    
-  see: https://github.com/ksh93/ksh/commit/[f207cd57](https://github.com/ksh93/ksh/commit/f207cd57)    
+  see: https://github.com/ksh93/ksh/commit/f207cd57)    
   discussion: https://github.com/ksh93/ksh/issues/79
 
 * [ksh93-alias-k.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-alias-k.dif)    
@@ -84,7 +84,7 @@ The following have NOT been upstreamed, because:
   Your .spec applies this patch conditionally so it should not be upstreamed.    
   Note that the race condition with vfork() or posix_spawn() is fixed by using    
   fork() if job control is enabled.    
-  see: https://github.com/ksh93/ksh/commit/[f207cd57](https://github.com/ksh93/ksh/commit/f207cd57)    
+  see: https://github.com/ksh93/ksh/commit/f207cd57    
   discussion: https://github.com/ksh93/ksh/issues/79
 
 * [ksh93-fdstatus.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-fdstatus.dif)    
@@ -112,8 +112,8 @@ The following have NOT been upstreamed, because:
 
 * [ksh93-path-skip.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-path-skip.dif)    
   Different fix from ksh2020 already applied:    
-  https://github.com/ksh93/ksh/commit/[eee47df4](https://github.com/ksh93/ksh/commit/eee47df4)    
-  https://github.com/att/ast/commit/[3bc58164](https://github.com/ksh93/ksh/commit/3bc58164)
+  https://github.com/ksh93/ksh/commit/eee47df4    
+  https://github.com/att/ast/commit/3bc58164
 
 * [ksh93-profile.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-profile.dif)    
   I can't determine if this patch is necessary or correct, and the code    
