@@ -62,7 +62,7 @@ The following have NOT been upstreamed, because:
   Your .spec applies this patch conditionally so it should not be upstreamed.    
   Note that the race condition with vfork() or posix_spawn() is fixed by using    
   fork() if job control is enabled.    
-  see: https://github.com/ksh93/ksh/commit/f207cd57)    
+  see: https://github.com/ksh93/ksh/commit/f207cd57    
   discussion: https://github.com/ksh93/ksh/issues/79
 
 * [ksh93-alias-k.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-alias-k.dif)    
