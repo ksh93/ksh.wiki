@@ -1,0 +1,8 @@
+Welcome to the ksh wiki!
+
+
+ksh 93u+m incorporates not only many of its own bugfixes but also most of the patches provided by OpenSUSE, Red Hat and Solaris. Here is information for package maintainers who want to upgrade ksh 93u+ to 93u+m:
+
+* [[Patch Upstream Report: OpenSUSE]]
+* [[Patch Upstream Report: Red Hat]]
+* [[Patch Upstream Report: Solaris]]
