@@ -17,7 +17,6 @@ The following OpenSUSE patches have now been upstreamed:
 * [ksh93-joblock.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-joblock.dif) --> [52067c3d](https://github.com/ksh93/ksh/commit/52067c3d):   Backport atomic job locking from ksh 93v- beta
 * [ksh93-jobs.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-jobs.dif) --> [88e8fa67](https://github.com/ksh93/ksh/commit/88e8fa67):   Avoid crash due to broken optimisation in job locking [OpenSUSE]
 * [ksh93-limit-name-len.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-limit-name-len.dif) --> [9f980ba6](https://github.com/ksh93/ksh/commit/9f980ba6):   sh_setmatch(): fix node size calculation
-* [ksh93-limits.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-limits.dif) --> [7a6980a3](https://github.com/ksh93/ksh/commit/7a6980a3):   libast/comp/conf.sh: apply limits detection fixes for Linux
 * [ksh93-longenv.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-longenv.dif) --> [05ac1dbb](https://github.com/ksh93/ksh/commit/05ac1dbb):   Fix crash upon running many subshells (#113)
 * [ksh93-no-sysctl.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-no-sysctl.dif) --> [8a58166b](https://github.com/ksh93/ksh/commit/8a58166b):   Add OpenSUSE fixes for the uname builtin on Linux
 * [ksh93-nvtree-free.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-nvtree-free.dif) --> [10b6ba80](https://github.com/ksh93/ksh/commit/10b6ba80):   Fix memory corruption when a compound variable is unset (#49)
@@ -106,6 +105,22 @@ The following have NOT been upstreamed, because:
 
 * [ksh93-jpold.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-jpold.dif)    
   This is already part of a Red Hat patch that was applied in [ce68e1be](https://github.com/ksh93/ksh/commit/ce68e1be).
+
+* [ksh93-limits.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-limits.dif)    
+  This patch breaks the build on Alpine Linux with the musl C library. The build error is as follows:
+```
++ cc -D_BLD_DLL -fPIC -D_BLD_ast '-D_AST_git_commit="9ddb45b1"' -Os -I. -I/usr/local/src/ksh/src/lib/libast -Icomp -I/usr/local/src/ksh/src/lib/libast/comp -Iport -I/usr/local/src/ksh/src/lib/libast/port -Isfio -I/usr/local/src/ksh/src/lib/libast/sfio -Istdio -I/usr/local/src/ksh/src/lib/libast/stdio -Iinclude -I/usr/local/src/ksh/src/lib/libast/include -Istd -I/usr/local/src/ksh/src/lib/libast/std -I/usr/local/src/ksh/arch/linux.i386-64/include -D_PACKAGE_ast -c /usr/local/src/ksh/src/lib/libast/stdio/vfwscanf.c
+/usr/local/src/ksh/src/lib/libast/stdio/vfwscanf.c: In function '_ast_vfwscanf':
+/usr/local/src/ksh/src/lib/libast/stdio/vfwscanf.c:102:40: error: 'OPEN_MAX' undeclared (first use in this function); did you mean 'FOPEN_MAX'?
+  102 |   if (t = sfnew(NiL, buf, sizeof(buf), OPEN_MAX+1, SF_READ))
+      |                                        ^~~~~~~~
+      |                                        FOPEN_MAX
+/usr/local/src/ksh/src/lib/libast/stdio/vfwscanf.c:102:40: note: each undeclared identifier is reported only once for each function it appears in
+mamake [lib/libast]: *** exit code 1 making vfwscanf.o
+mamake: *** exit code 1 making lib/libast
+mamake: *** exit code 1 making all
+package: make done  at Wed Feb  3 22:52:33 CET 2021 in /usr/local/src/ksh/arch/linux.i386-64
+```
 
 * [ksh93-malloc-hook.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-malloc-hook.dif) - description: "fix build with std malloc"    
   Not convinced this is needed; it builds just fine with standard malloc now.
