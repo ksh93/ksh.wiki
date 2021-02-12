@@ -364,7 +364,7 @@ It falls back to getpid() to set a process group ID. Should that not be getpgrp(
     
 public bug: https://bugzilla.redhat.com/1019334    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-manfix4.patch    
-REJECTED: The original documentation is correct and the patch is wrong.
+REJECTED: The original documentation [is correct](https://github.com/ksh93/ksh/blob/37a18bab7173427ce045c9a67772cb98eb678cb7/src/cmd/ksh93/sh/xec.c#L1684-L1694) and the patch is wrong.
 </strong>
 
 ----
