@@ -3,8 +3,9 @@ The following OpenSUSE patches have now been upstreamed:
 
 * [cpp.patch](https://build.opensuse.org/package/view_file/shells/ksh/cpp.patch) --> [e79c2929](https://github.com/ksh93/ksh/commit/e79c2929):   iffe depends on cc -E not inserting newlines between tokens
 * [ksh93-aso.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-aso.dif) --> [e2c2753e](https://github.com/ksh93/ksh/commit/e2c2753e):   libast: Fix detection of GCC 4.1+ 64/32-bit atomic operations model
-* [ksh93-builtin.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-builtin.dif) --> [5a2e7dae](https://github.com/ksh93/ksh/commit/5a2e7dae):   pty: Fix signal handling (re: [1ca9286a](https://github.com/ksh93/ksh/commit/1ca9286a))
-* [ksh93-compat.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-compat.dif) --> [be339424](https://github.com/ksh93/ksh/commit/be339424):   Some more build fixes from OpenSUSE</tr>
+* [ksh93-builtin.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-builtin.dif) --> [5a2e7dae](https://github.com/ksh93/ksh/commit/5a2e7dae):   pty: Fix signal handling (re: [1ca9286a](https://github.com/ksh93/ksh/commit/1ca9286a))    
+  Problems introduced by this patch were fixed in: [206bba4f](https://github.com/ksh93/ksh/commit/206bba4f) (pty.c: Restore build on systems without cfmakeraw(3)) and [a5c53a59](https://github.com/ksh93/ksh/commit/a5c53a59) (pty: more tweaks)
+* [ksh93-compat.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-compat.dif) --> [be339424](https://github.com/ksh93/ksh/commit/be339424):   Some more build fixes from OpenSUSE
 * [ksh93-dttree-crash.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-dttree-crash.dif) --> [cc492752](https://github.com/ksh93/ksh/commit/cc492752):   libast: Update cdt(3): Allow empty strings in (dt)trees
 * [ksh93-edpredict.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-edpredict.dif) --> [db5621db](https://github.com/ksh93/ksh/commit/db5621db):   Fix editor prediction code garbling input
 * [ksh93-env.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-env.dif) --> [3ad43070](https://github.com/ksh93/ksh/commit/3ad43070):   name.c: fix possible crash in attstore()
@@ -22,7 +23,8 @@ The following OpenSUSE patches have now been upstreamed:
 * [ksh93-nvtree-free.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-nvtree-free.dif) --> [10b6ba80](https://github.com/ksh93/ksh/commit/10b6ba80):   Fix memory corruption when a compound variable is unset (#49)
 * [ksh93-optimizeleak.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-optimizeleak.dif) --> [9b5ff0f8](https://github.com/ksh93/ksh/commit/9b5ff0f8):   Fix leak in optimize processing
 * [ksh93-pathtemp.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-pathtemp.dif) --> [db71b3ad](https://github.com/ksh93/ksh/commit/db71b3ad):   libast: robustness fixes for temporary files and streams
-* [ksh93-redirectleak.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-redirectleak.dif) --> [db72f41f](https://github.com/ksh93/ksh/commit/db72f41f):   Fix subshell file descriptor leak. (A bug introduced by that patch was fixed in [fb755163](https://github.com/ksh93/ksh/commit/fb755163): Fix exec/redirect (fd != 1) in shared-state comsub.)
+* [ksh93-redirectleak.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-redirectleak.dif) --> [db72f41f](https://github.com/ksh93/ksh/commit/db72f41f):   Fix subshell file descriptor leak    
+  (This patch introduced a bug, fixed in [fb755163](https://github.com/ksh93/ksh/commit/fb755163): Fix exec/redirect (fd != 1) in shared-state comsub)
 * [ksh93-reg.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-reg.dif) --> [69e18de5](https://github.com/ksh93/ksh/commit/69e18de5):   edit.c: Fix history generation if there are zero arguments
 * [ksh93-sfio.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-sfio.dif) --> [1bd06207](https://github.com/ksh93/ksh/commit/1bd06207):   libast: sfio(3) fixes from ksh 93v- beta
 * [ksh93-signals.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-signals.dif) --> [fa3a3d79](https://github.com/ksh93/ksh/commit/fa3a3d79):   sh_ntfork(): handle SIGTSTP along with SIGTTIN and SIGTTOU
