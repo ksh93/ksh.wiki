@@ -384,7 +384,7 @@ DONE: [ce68e1be](https://github.com/ksh93/ksh/commit/ce68e1be)
     
 private bug: https://bugzilla.redhat.com/1066589    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-filecomsubst.patch    
-DONE: [fe6d0903](https://github.com/ksh93/ksh/commit/fe6d0903)
+DONE: [fe6d0903](https://github.com/ksh93/ksh/commit/fe6d0903), improved by [7444fc7c](https://github.com/ksh93/ksh/commit/7444fc7c)
 
 ----
 
