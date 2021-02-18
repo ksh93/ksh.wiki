@@ -45,8 +45,8 @@ APPLIED in [54c4e942](https://github.com/ksh93/ksh/commit/54c4e942)
 *NOT APPLIED; tagged as Solaris-specific. Does not currently apply cleanly due to code changes/cleanups. Also, this introduces so many file descriptor validations that I’d be concerned about a possible performance regression. 93u+m has fixed several related bugs with patches from Red Hat, et al. Please check if any of the Solaris bug(s) associated with this patch are still reproducible. (See also 120-CR7089799.patch)*    
     
 [105-CR7032068.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/105-CR7032068.patch)    
-APPLIED in [096f46ee](https://github.com/ksh93/ksh/commit/096f46ee)    
-    
+~~APPLIED in [096f46ee](https://github.com/ksh93/ksh/commit/096f46ee),~~ ***REVERTED*** in [8c2d8e5f](https://github.com/ksh93/ksh/commit/8c2d8e5f) because it [causes a crash](https://github.com/ksh93/ksh/issues/180#issuecomment-780980442) and/or a regression.
+ 
 [110-CR7061011.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/110-CR7061011.patch)    
 APPLIED in [3f150672](https://github.com/ksh93/ksh/commit/3f150672)    
     
