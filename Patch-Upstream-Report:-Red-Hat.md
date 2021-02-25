@@ -51,7 +51,7 @@ DONE: [a8f6d6b8](https://github.com/ksh93/ksh/commit/a8f6d6b8)
     
 private bug: https://bugzilla.redhat.com/1324990    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-subshell-leak.patch    
-DONE: [361fe1fc](https://github.com/ksh93/ksh/commit/361fe1fc), [99065353](https://github.com/ksh93/ksh/commit/99065353)
+DONE: [361fe1fc](https://github.com/ksh93/ksh/commit/361fe1fc)
 
 ----
 
@@ -152,7 +152,7 @@ DONE: [045fe6a1](https://github.com/ksh93/ksh/commit/045fe6a1)
     
 public bug: https://bugzilla.redhat.com/1176670    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-alarmifs.patch    
-DONE: [18b3f4aa](https://github.com/ksh93/ksh/commit/18b3f4aa)
+DONE: [18b3f4aa](https://github.com/ksh93/ksh/commit/18b3f4aa), ***part reverted** in [f033bb03](https://github.com/ksh93/ksh/commit/f033bb03)*
 
 ----
 
