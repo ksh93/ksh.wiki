@@ -279,7 +279,7 @@ DONE (better): [b7932e87](https://github.com/ksh93/ksh/commit/b7932e87), [c382ce
 > execution bit (#1102627)    
     
 public bug: https://bugzilla.redhat.com/1102627    
-patched by: √https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-cdfix3.patch    
+patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-cdfix3.patch    
 (on cold ice) new ‘cd’ (#3/5)
 
 </em>
