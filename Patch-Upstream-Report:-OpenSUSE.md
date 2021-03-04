@@ -67,7 +67,7 @@ The following have NOT been upstreamed, because:
   discussion: https://github.com/ksh93/ksh/issues/79
 
 * [ksh93-alias-k.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-alias-k.dif)    
-  In fact this was not upstramed in 93v- as claimed. It's also wrong: alias    
+  In fact this was not upstreamed in 93v- as claimed. It's also wrong: alias    
   and hash should not be declaration builtins as they do not modify variables.    
   Please show me the contents of the non-public bug [bnc#824187] so I can    
   verify if a fix is still needed.
