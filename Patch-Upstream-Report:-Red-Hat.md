@@ -546,8 +546,9 @@ related patches:
 *   <em>https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-cdfix2.patch    
     (on cold ice) new ‘cd’ (#2/5)</em>    
 *   <strong> https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-tabfix.patch    
-    REJECTED: breaks continued tab file listing at 3rd element.    
-    This fixes https://bugzilla.redhat.com/889745 but a better fix is necessary.</strong>    
+    REJECTED: breaks menu-based filename completion completely after the first slash: all digits are taken as literal characters then so it becomes impossible to select from the menu.    
+    This fixes https://bugzilla.redhat.com/889745 but a better fix is necessary.    
+    See: https://github.com/ksh93/ksh/issues/198</strong>    
 *   https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20130214-fixkill.patch    
     DONE: [ff358f34](https://github.com/ksh93/ksh/commit/ff358f34), [88e8fa67](https://github.com/ksh93/ksh/commit/88e8fa67)
 
