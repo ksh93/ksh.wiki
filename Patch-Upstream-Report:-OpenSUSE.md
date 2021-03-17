@@ -104,7 +104,7 @@ The following have NOT been upstreamed, because:
 * [ksh-locale.patch](https://build.opensuse.org/package/view_file/shells/ksh/ksh-locale.patch)    
   No-op change.
 
-* [ksh93-joblock.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-joblock.dif) --> [52067c3d](https://github.com/ksh93/ksh/commit/52067c3d):   Backport atomic job locking from ksh 93v- beta
+* [ksh93-joblock.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-joblock.dif) --> [52067c3d](https://github.com/ksh93/ksh/commit/52067c3d):   Backport atomic job locking from ksh 93v- beta    
   ***Reverted*** in [595a0a56](https://github.com/ksh93/ksh/commit/595a0a56) because it breaks the build on Cygwin.
 
 * [ksh93-jpold.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-jpold.dif)    
