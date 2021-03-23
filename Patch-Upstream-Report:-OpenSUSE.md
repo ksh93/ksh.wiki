@@ -75,7 +75,7 @@ The following have NOT been upstreamed, because:
 * [ksh93-backtick.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-backtick.dif)    
   Not applicable; command substitutions have been fixed by smaller Red Hat    
   patches and it is working well now. Please verify against your reproducers    
-  from bnc#887320] [bnc#926172] [bnc#934437] [bnc#953533] [bnc#955221]    
+  from [bnc#887320] [bnc#926172] [bnc#934437] [bnc#953533] [bnc#955221]    
   (would be nice if I could see those bugs, too)
 
 * [ksh93-cdpwd.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-cdpwd.dif)    
