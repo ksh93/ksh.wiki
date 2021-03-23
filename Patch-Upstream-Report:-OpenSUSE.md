@@ -18,10 +18,10 @@ The following OpenSUSE patches have now been upstreamed:
 * [ksh93-jobs.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-jobs.dif) --> [88e8fa67](https://github.com/ksh93/ksh/commit/88e8fa67):   Avoid crash due to broken optimisation in job locking [OpenSUSE]
 * [ksh93-limit-name-len.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-limit-name-len.dif) --> [9f980ba6](https://github.com/ksh93/ksh/commit/9f980ba6):   sh_setmatch(): fix node size calculation
 * [ksh93-longenv.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-longenv.dif) --> [05ac1dbb](https://github.com/ksh93/ksh/commit/05ac1dbb):   Fix crash upon running many subshells (#113)
+* [ksh93-malloc-hook.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-malloc-hook.dif) --> [22e044c3](https://github.com/ksh93/ksh/commit/22e044c3):   Fix compile when using tcc >0.9.27 (#238)
 * [ksh93-no-sysctl.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-no-sysctl.dif) --> [8a58166b](https://github.com/ksh93/ksh/commit/8a58166b):   Add OpenSUSE fixes for the uname builtin on Linux
 * [ksh93-nvtree-free.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-nvtree-free.dif) --> [10b6ba80](https://github.com/ksh93/ksh/commit/10b6ba80):   Fix memory corruption when a compound variable is unset (#49)
 * [ksh93-optimizeleak.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-optimizeleak.dif) --> [9b5ff0f8](https://github.com/ksh93/ksh/commit/9b5ff0f8):   Fix leak in optimize processing
-* [ksh93-malloc-hook.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-malloc-hook.dif) --> [22e044c3](https://github.com/ksh93/ksh/commit/22e044c3):   Fix compile when using tcc >0.9.27 (#238)
 * [ksh93-pathtemp.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-pathtemp.dif) --> [db71b3ad](https://github.com/ksh93/ksh/commit/db71b3ad):   libast: robustness fixes for temporary files and streams
 * [ksh93-redirectleak.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-redirectleak.dif) --> [db72f41f](https://github.com/ksh93/ksh/commit/db72f41f):   Fix subshell file descriptor leak    
   (This patch introduced a bug, fixed in [fb755163](https://github.com/ksh93/ksh/commit/fb755163): Fix exec/redirect (fd != 1) in shared-state comsub)
