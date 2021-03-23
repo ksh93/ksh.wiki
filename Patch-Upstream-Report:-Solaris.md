@@ -111,7 +111,7 @@ APPLIED in [02a14ff9](https://github.com/ksh93/ksh/commit/02a14ff9)
 *NOT APPLIED. This changes the overflow behaviour of bitwise left-shift and right-shift operators in a way that is inconsistent with all other shells (mksh, bash, dash, yash, zsh). They all wrap around and so does ksh93 before this patch; with the patch, any shift overflow (e.g. $((1<<128)), $((1<<129)), etc.) yields zero. Before I apply this I need to see a concrete and convincing reason why the old behaviour is a problem and the new behaviour is better.*    
     
 [230-18229654.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/230-18229654.patch)    
-*NOT APPLIED. Causes the ‘alarm’ builtin regression test in builtins.sh to hang on FreeBSD. Please check whether the relevant Solaris bug is still reproducible on 93u+mq on Solaris; the fix applied in [18b3f4aa](https://github.com/ksh93/ksh/commit/18b3f4aa) might have rendered this patch redundant.*    
+*NOT APPLIED. Causes the ‘alarm’ builtin regression test in builtins.sh to hang on FreeBSD. Please check whether the relevant Solaris bug is still reproducible on 93u+m on Solaris; the fix applied in [18b3f4aa](https://github.com/ksh93/ksh/commit/18b3f4aa) might have rendered this patch redundant.*    
     
 [235-19907453.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/235-19907453.patch)    
 APPLIED in [66c955bc](https://github.com/ksh93/ksh/commit/66c955bc) (Red Hat patch, which is identical)    
