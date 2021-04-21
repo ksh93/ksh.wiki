@@ -92,7 +92,7 @@ DONE: [bd283959](https://github.com/ksh93/ksh/commit/bd283959)
 ----
 
 > * Wed Aug 19 2015 Michal Hlavinka <mhlavink@redhat.com> - 20120801-31    
-> - fix another occurence of previous bug (#1247383)    
+> - fix another occurrence of previous bug (#1247383)    
 > * Wed Aug 12 2015 Michal Hlavinka <mhlavink@redhat.com> - 20120801-30    
 > - do not free constant string trap (#1247383)    
     
@@ -179,7 +179,7 @@ DONE: [f7c3565f](https://github.com/ksh93/ksh/commit/f7c3565f)
 
 ----
 
-> - declaration of a two dimemsional associatve array could add an    
+> - declaration of a two dimensional associative array could add an    
 > extra 0 element (#1173668)    
     
 public bug: https://bugzilla.redhat.com/1173668    
@@ -196,7 +196,7 @@ DONE: [fdb9781e](https://github.com/ksh93/ksh/commit/fdb9781e), improved in: [95
 
 ----
 
-> - fixes memmory leak on unset of associative array (#1189294)    
+> - fixes memory leak on unset of associative array (#1189294)    
     
 public bug: https://bugzilla.redhat.com/1189294    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-assoc-unset-leak.patch    
@@ -312,7 +312,7 @@ DONE: [a14d17c0](https://github.com/ksh93/ksh/commit/a14d17c0)
 
 ----
 
-> - fix incorrect rounding of numsers 0.5 < |x| <1.0 in printf (#1070350)    
+> - fix incorrect rounding of numbers 0.5 < |x| <1.0 in printf (#1070350)    
     
 private bug: https://bugzilla.redhat.com/1070350    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-roundit.patch    
@@ -338,7 +338,7 @@ DONE: [4ce486a7](https://github.com/ksh93/ksh/commit/4ce486a7)
 
 ----
 
-> - using typeset -l with a restricted variabled caused segmentation    
+> - using typeset -l with a restricted variable caused segmentation    
 > fault (#1083713)    
     
 private bug: https://bugzilla.redhat.com/1083713    
@@ -495,7 +495,7 @@ DONE: [fe20311f](https://github.com/ksh93/ksh/commit/fe20311f), [0d3bedd6](https
 ----
 
 > * Thu Jul 11 2013 Michal Hlavinka <mhlavink@redhat.com> - 20120801-3    
-> - assigment to right justified variables did not work correctly (#903750)    
+> - assignment to right justified variables did not work correctly (#903750)    
     
 private bug: https://bugzilla.redhat.com/903750    
 DONE: [73038247](https://github.com/ksh93/ksh/commit/73038247) (regress test only)
@@ -527,7 +527,7 @@ DONE: [7e5fd3e9](https://github.com/ksh93/ksh/commit/7e5fd3e9)
 
 ----
 
-> - prevent fork bomb trigered by SIGSTP (#922851)    
+> - prevent fork bomb triggered by SIGTSTP (#922851)    
     
 public bug: https://bugzilla.redhat.com/922851    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-forkbomb.patch    
