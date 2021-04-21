@@ -60,7 +60,8 @@ DONE: [361fe1fc](https://github.com/ksh93/ksh/commit/361fe1fc)
     
 public bug: https://bugzilla.redhat.com/1212992    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20140801-diskfull.patch    
-DONE: [ceb77b13](https://github.com/ksh93/ksh/commit/ceb77b13)
+~~DONE: [ceb77b13](https://github.com/ksh93/ksh/commit/ceb77b13)~~    
+REVERTED in [b7dde4e7](https://github.com/ksh93/ksh/commit/b7dde4e7) as it caused bug [#281](https://github.com/ksh93/ksh/issues/281). Further testing showed that this patch is redundant as of commit [970069a6](https://github.com/ksh93/ksh/commit/970069a6) as that also fixes the login crash on disk full.
 
 ----
 
