@@ -135,7 +135,7 @@ FIXED differently in [e1c41bb2](https://github.com/ksh93/ksh/commit/e1c41bb2) an
 Regression test added from reproducer in https://github.com/att/ast/issues/7    
     
 [255-22964126.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/255-22964126.patch)    
-22964126 ksh93 memory leak:unset is not properly freeing members of a…    
+22964126 ksh93 memory leak:unset is not properly freeing members of an associative array    
 APPLIED in [e70925ce](https://github.com/ksh93/ksh/commit/e70925ce)    
     
 [260-22964338.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/260-22964338.patch)    
@@ -151,7 +151,7 @@ APPLIED in [36da314c](https://github.com/ksh93/ksh/commit/36da314c) (from differ
 APPLIED in [bb4745e8](https://github.com/ksh93/ksh/commit/bb4745e8)    
     
 [275-20855453.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/275-20855453.patch)    
-20855453 ksh93 echo displaying wrong variable value due to missing EI…    
+20855453 ksh93 echo displaying wrong variable value due to missing EIO handling    
 APPLIED in [7c47ab56](https://github.com/ksh93/ksh/commit/7c47ab56)    
     
 [280-23332860.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/280-23332860.patch)    
@@ -163,7 +163,7 @@ APPLIED in [17ebfbf6](https://github.com/ksh93/ksh/commit/17ebfbf6)
 *NOT APPLIED (Solaris-specific compile patch).*    
     
 [285-30771135.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/285-30771135.patch)    
-30771135 Reworked fix for [27346819](https://github.com/ksh93/ksh/commit/27346819) - Unable to hold the return value …    
+30771135 Reworked fix for 27346819 - Unable to hold the return value of a function in ksh93    
 APPLIED in [ab98ec65](https://github.com/ksh93/ksh/commit/ab98ec65)    
     
 [286-30889561.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/286-30889561.patch)    
