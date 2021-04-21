@@ -53,7 +53,7 @@ The following have NOT been upstreamed, because:
   change in format[] was needed. The corresponding change in zone[]    
   made it prefer UTC for London time, even in summer time, which is    
   wrong -- e.g.:
-```
+```sh
       $ LANG=C TZ=Europe/London arch/*/bin/ksh -c 'date; printf %T\\n now'    
       Tue Jun 30 01:39:09 BST 2020    
       Tue Jun 30 00:39:09 UTC 2020
@@ -164,5 +164,5 @@ package: make done  at Wed Feb  3 22:52:33 CET 2021 in /usr/local/src/ksh/arch/l
 * [ksh93.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93.dif)    
   Misc undocumented changes with unclear reasons, most look OS-specific.
 
-* [workaround-stupid-build-system.diff](https://build.opensuse.org/package/view_file/shells/ksh/workaround-stupid-build-system.diff):    
+* [workaround-stupid-build-system.diff](https://build.opensuse.org/package/view_file/shells/ksh/workaround-stupid-build-system.diff)    
   Not applicable, should not be needed now.
