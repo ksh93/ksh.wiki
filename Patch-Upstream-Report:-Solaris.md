@@ -75,8 +75,8 @@ APPLIED in [aa7713c2](https://github.com/ksh93/ksh/commit/aa7713c2), [8e8ff5f6](
 APPLIED in [aa7713c2](https://github.com/ksh93/ksh/commit/aa7713c2)    
     
 [165-CR7186440_ksh93_disable_predictive_editing.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/165-CR7186440_ksh93_disable_predictive_editing.patch)    
-*NOT APPLIED; this disables SHOPT_EDPREDICT, which looks like a Solaris-specific default configuration change. However, please note that commit [db5621db](https://github.com/ksh93/ksh/commit/db5621db) (fix editor prediction code garbling input; patch from OpenSUSE) may have fixed the bug that prompted you to disable this.*    
-    
+APPLIED in [9530f09b](https://github.com/ksh93/ksh/commit/9530f09b). Discussion: [#233](https://github.com/ksh93/ksh/issues/233)
+
 [180-Bug15808407.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/180-Bug15808407.patch)    
 Not applicable; obsoleted by [3654ee73](https://github.com/ksh93/ksh/commit/3654ee73) (since the buggy nv_shell() function is gone, shp is never invalid)    
     
