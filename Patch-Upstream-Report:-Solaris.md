@@ -78,8 +78,8 @@ APPLIED in [aa7713c2](https://github.com/ksh93/ksh/commit/aa7713c2)
 APPLIED in [9530f09b](https://github.com/ksh93/ksh/commit/9530f09b). Discussion: [#233](https://github.com/ksh93/ksh/issues/233)
 
 [180-Bug15808407.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/180-Bug15808407.patch)    
-Not applicable; obsoleted by [3654ee73](https://github.com/ksh93/ksh/commit/3654ee73) (since the buggy nv_shell() function is gone, shp is never invalid)    
-    
+Not applicable; obsoleted by [3654ee73](https://github.com/ksh93/ksh/commit/3654ee73) and [2fdf394b](https://github.com/ksh93/ksh/commit/2fdf394b)
+
 [185-Bug17714341.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/185-Bug17714341.patch)    
 APPLIED in [5d7e00a1](https://github.com/ksh93/ksh/commit/5d7e00a1)    
     
