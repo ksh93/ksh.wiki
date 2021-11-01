@@ -218,8 +218,8 @@ DONE: [960a1a99](https://github.com/ksh93/ksh/commit/960a1a99)
 > pipe buffer (#1138751)    
     
 public bug: https://bugzilla.redhat.com/1138751    
-patched by (patch of patch): https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20140415-hokaido.patch    
-DUPE: [4ce486a7](https://github.com/ksh93/ksh/commit/4ce486a7); regress test added: [95225e1e](https://github.com/ksh93/ksh/commit/95225e1e)
+patched by (patch of patch): https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/   
+DUPE: [4ce486a7](https://github.com/ksh93/ksh/commit/4ce486a7); regress test added: [95225e1e](https://github.com/ksh93/ksh/commit/95225e1e); superseded: [42becab6](https://github.com/ksh93/ksh/commit/42becab6)
 
 ----
 
@@ -334,7 +334,7 @@ DONE: [6e515f1d](https://github.com/ksh93/ksh/commit/6e515f1d)
     
 private bug: https://bugzilla.redhat.com/1062296    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20140415-hokaido.patch    
-DONE: [4ce486a7](https://github.com/ksh93/ksh/commit/4ce486a7)
+DONE: [4ce486a7](https://github.com/ksh93/ksh/commit/4ce486a7); superseded: [42becab6](https://github.com/ksh93/ksh/commit/42becab6)
 
 ----
 
