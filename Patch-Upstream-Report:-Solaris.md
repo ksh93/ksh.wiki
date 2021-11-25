@@ -140,7 +140,7 @@ APPLIED in [e70925ce](https://github.com/ksh93/ksh/commit/e70925ce)
     
 [260-22964338.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/260-22964338.patch)    
 22964338 ksh93 appears to send SIGHUP to unrelated processes on occasion    
-APPLIED in [62cf88d0](https://github.com/ksh93/ksh/commit/62cf88d0)    
+APPLIED/CHANGED in [62cf88d0](https://github.com/ksh93/ksh/commit/62cf88d0), [6d3796c0](https://github.com/ksh93/ksh/commit/6d3796c0bcc6d073bb1c84981d6166cf3b6d5c53)    
     
 [265-22964358.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/265-22964358.patch)    
 22964358 ksh93: -u option does not treat unset parameter as an error    
