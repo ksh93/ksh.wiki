@@ -15,7 +15,7 @@ NOT APPLICABLE (file not part of 93u+m; we do not maintain the extra AST utiliti
 APPLIED in [74b41621](https://github.com/ksh93/ksh/commit/74b41621)    
     
 [035-CR7036535.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/035-CR7036535.patch)    
-*NOT APPLIED; I don’t see why using memcmp(3) is wrong here, and patch is marked as Solaris-specific…*    
+APPLIED in [d40d998e](https://github.com/ksh93/ksh/commit/d40d998e)    
     
 [040-CRXXX_Error_Catalog.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/040-CRXXX_Error_Catalog.patch)    
 NOT APPLICABLE (file not part of 93u+m; we do not maintain the extra AST utilities)    
