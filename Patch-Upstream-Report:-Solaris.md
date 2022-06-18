@@ -157,6 +157,7 @@ APPLIED in [7c47ab56](https://github.com/ksh93/ksh/commit/7c47ab56)
 [280-23332860.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/280-23332860.patch)    
 23332860 ksh93 stdout being redirected to file on exit    
 APPLIED in [17ebfbf6](https://github.com/ksh93/ksh/commit/17ebfbf6)    
+SUPERSEDED in [88aa369e](https://github.com/ksh93/ksh/commit/88aa369e)    
     
 [281-15811478.patch](https://github.com/oracle/solaris-userland/blob/master/components/ksh93/patches/281-15811478.patch)    
 15811478 ksh93 RUNPATH and RPATH seem to be set to $ORIGIN/../lib    
