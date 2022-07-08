@@ -33,6 +33,6 @@ do	[[ -f $file ]] || continue
 done < <(
 	git diff --name-only
 	git diff --name-only --cached
-	git diff-tree --name-only -r $first_commit..dev
+	git diff-tree --name-only -r $first_commit..HEAD
 )
 ```
