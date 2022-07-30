@@ -2,7 +2,7 @@
 This is a central place to keep documentation, tips and tricks, helper scripts, etc. that can help maintain ksh 93u+m.
 
 === Helper scripts ===
-* [[update-copyright-years.sh]] – update the ksh 93u+m copyright year in the headers of files changed since the new year
+* [[update-copyright.sh]] – update the ksh 93u+m copyright year in the headers of files changed since the new year
 
 === Upstreamed third-party ksh 93u+ patches ===
 ksh 93u+m incorporates not only many of its own bugfixes but also most of the patches provided by OpenSUSE, Red Hat and Solaris. Here is information for package maintainers who want to upgrade ksh 93u+ to 93u+m:
