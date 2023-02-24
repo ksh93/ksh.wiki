@@ -15,3 +15,4 @@ All of these sections are incomplete
  * `__` special variable. (undocumented)
  * `.sh.sig` special compound variable. Exposes the `siginfo_t` structure. (undocumented)
  * `set -K` numeric and reverse sorting for various kinds of arrays or positional parameters.
+ * `typeset -c new=obj` Like `typeset -m` (move) but performs an object copy from obj to new.
