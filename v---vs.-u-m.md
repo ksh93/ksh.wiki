@@ -5,7 +5,7 @@ All of these sections are incomplete
 ## Bugs in u+m with fixes in v-
  * Prefixing `command` doesn't de-specialize special builtins.
 ## Bugs in v- with fixes in u+m
- * Many. Many not user visible. To do.
+ * `<>file` default fd
 ## Features in u+m not in v-
  * `typeset -g`
  * `.sh.{p,}pid` special variables. (partial substitute for the `pids` builtin)
