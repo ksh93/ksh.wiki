@@ -3,7 +3,9 @@ user-visible changes between `93v- 2014-12-24` and `93u+m*`
 All of these sections are incomplete
 
 ## Bugs in u+m with fixes in v-
- * Prefixing `command` doesn't de-specialize special builtins.
+ TODO: Add list of applicable bugfixes in 93v- not yet backported to 93u+m.
+       The 93v- RELEASE file lists at least some of these bugfixes:  
+       https://github.com/ksh93/ksh93-history/blob/2016-01-10/src/cmd/ksh93/RELEASE
 ## Bugs in v- with fixes in u+m
  * `<>file` default fd
 ## Features in u+m not in v-
