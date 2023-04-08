@@ -16,7 +16,7 @@ The following OpenSUSE patches have now been upstreamed:
 * [ksh93-heredoclex.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-heredoclex.dif) --> [6e515f1d](https://github.com/ksh93/ksh/commit/6e515f1d):   Fix command substitutions run on the same line as a here-doc (#91)
 * [ksh93-ia64.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-ia64.dif) --> [0684806d](https://github.com/ksh93/ksh/commit/0684806d):   feature tests: signbit detection fix for ia64
 * [ksh93-joblock.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-joblock.dif) --> [52067c3d](https://github.com/ksh93/ksh/commit/52067c3d):   Backport atomic job locking from ksh 93v- beta    
-  (Reverted in [595a0a56](https://github.com/ksh93/ksh/commit/595a0a56), then reapplied in [1560223d](https://github.com/ksh93/ksh/commit/1560223d) )
+  (Reverted in [595a0a56](https://github.com/ksh93/ksh/commit/595a0a56), then reapplied in [1560223d](https://github.com/ksh93/ksh/commit/1560223d))
 * [ksh93-jobs.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-jobs.dif) --> [88e8fa67](https://github.com/ksh93/ksh/commit/88e8fa67):   Avoid crash due to broken optimisation in job locking [OpenSUSE]
 * [ksh93-limit-name-len.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-limit-name-len.dif) --> [9f980ba6](https://github.com/ksh93/ksh/commit/9f980ba6):   sh_setmatch(): fix node size calculation
 * [ksh93-longenv.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-longenv.dif) --> [05ac1dbb](https://github.com/ksh93/ksh/commit/05ac1dbb):   Fix crash upon running many subshells (#113)
@@ -157,8 +157,7 @@ package: make done  at Wed Feb  3 22:52:33 CET 2021 in /usr/local/src/ksh/arch/l
   See https://github.com/ksh93/ksh/issues/153
 
 * [ksh93-suid_exec.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-suid_exec.dif)    
-  Conflicts with build patches for CDE/dtksh.    
-  Perhaps best to keep this a local patch only. It will need updating.
+  This patch is no longer applicable because `suid_exec` has been removed: [09811daf](https://github.com/ksh93/ksh/commit/09811daf).
 
 * [ksh93.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93.dif)    
   Misc undocumented changes with unclear reasons, most look OS-specific.
