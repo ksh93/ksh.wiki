@@ -15,6 +15,8 @@ The following OpenSUSE patches have now been upstreamed:
 * [ksh93-heredoc.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-heredoc.dif) --> [674a0c35](https://github.com/ksh93/ksh/commit/674a0c35):   Another lexical fix for here-documents (re: [6e515f1d](https://github.com/ksh93/ksh/commit/6e515f1d))
 * [ksh93-heredoclex.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-heredoclex.dif) --> [6e515f1d](https://github.com/ksh93/ksh/commit/6e515f1d):   Fix command substitutions run on the same line as a here-doc (#91)
 * [ksh93-ia64.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-ia64.dif) --> [0684806d](https://github.com/ksh93/ksh/commit/0684806d):   feature tests: signbit detection fix for ia64
+* [ksh93-joblock.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-joblock.dif) --> [52067c3d](https://github.com/ksh93/ksh/commit/52067c3d):   Backport atomic job locking from ksh 93v- beta    
+  (Reverted in [595a0a56](https://github.com/ksh93/ksh/commit/595a0a56), then reapplied in [1560223d](https://github.com/ksh93/ksh/commit/1560223d) )
 * [ksh93-jobs.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-jobs.dif) --> [88e8fa67](https://github.com/ksh93/ksh/commit/88e8fa67):   Avoid crash due to broken optimisation in job locking [OpenSUSE]
 * [ksh93-limit-name-len.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-limit-name-len.dif) --> [9f980ba6](https://github.com/ksh93/ksh/commit/9f980ba6):   sh_setmatch(): fix node size calculation
 * [ksh93-longenv.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-longenv.dif) --> [05ac1dbb](https://github.com/ksh93/ksh/commit/05ac1dbb):   Fix crash upon running many subshells (#113)
@@ -104,9 +106,6 @@ The following have NOT been upstreamed, because:
 
 * [ksh-locale.patch](https://build.opensuse.org/package/view_file/shells/ksh/ksh-locale.patch)    
   No-op change.
-
-* [ksh93-joblock.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-joblock.dif) --> [52067c3d](https://github.com/ksh93/ksh/commit/52067c3d):   Backport atomic job locking from ksh 93v- beta    
-  ***Reverted*** in [595a0a56](https://github.com/ksh93/ksh/commit/595a0a56) because it breaks the build on Cygwin.
 
 * [ksh93-jpold.dif](https://build.opensuse.org/package/view_file/shells/ksh/ksh93-jpold.dif)    
   This is already part of a Red Hat patch that was applied in [ce68e1be](https://github.com/ksh93/ksh/commit/ce68e1be).
