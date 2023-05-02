@@ -19,3 +19,4 @@ All of these sections are incomplete
  * `.sh.sig` special compound variable. Exposes the `siginfo_t` structure. (undocumented)
  * `set -K` numeric and reverse sorting for various kinds of arrays or positional parameters.
  * `typeset -c new=obj` Like `typeset -m` (move) but performs an object copy from obj to new. (undocumented)
+ * A short-lived feature in which `${ .sh.value=result; }` could be used to return a value was added then quietly removed. [reference](https://marc.info/?l=ast-users&m=136579832221487&w=4)
