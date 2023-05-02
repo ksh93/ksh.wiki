@@ -8,6 +8,7 @@ All of these sections are incomplete
        https://github.com/ksh93/ksh93-history/blob/2016-01-10/src/cmd/ksh93/RELEASE
 ## Bugs in v- with fixes in u+m
  * `<>file` default fd
+ * `function f { return; }` is now equal to `function f { return "$?"; }`. (not sure if bug or feature but now agrees with other shells.)
 ## Features in u+m not in v-
  * `typeset -g`
  * `.sh.{p,}pid` special variables. (partial substitute for the `pids` builtin)
