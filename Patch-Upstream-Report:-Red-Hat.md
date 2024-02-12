@@ -455,7 +455,7 @@ private bug: https://bugzilla.redhat.com/960034
 patched by (patch of patch): https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-kshmfix.patch    
 (DUPE) DONE: [7e5fd3e9](https://github.com/ksh93/ksh/commit/7e5fd3e9)
 
-This patch introduced a bug that caused interactive ksh to exit on Ctrl+C if SIGINT is ignored. This was fixed in [55dc80ce](https://github.com/ksh93/ksh/commit/55dc80ce).
+This patch introduced a bug that caused interactive ksh to exit on Ctrl+C if SIGINT is ignored. This was worked around with a kludge in [55dc80ce](https://github.com/ksh93/ksh/commit/55dc80ce). Later, I figured out that the kludge was only needed because the Red Hat patch failed to delete the siglongjmp() call after the killpg(), which causes incorrect behaviour if SIGINT is ignored. Properly fixed at last in [14aaf914](https://github.com/ksh93/ksh/commit/14aaf914).
 
 ----
 
@@ -527,7 +527,7 @@ private bug: https://bugzilla.redhat.com/960034
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-kshmfix.patch    
 DONE: [7e5fd3e9](https://github.com/ksh93/ksh/commit/7e5fd3e9)
 
-This patch introduced a bug that caused interactive ksh to exit on Ctrl+C if SIGINT is ignored. This was fixed in [55dc80ce](https://github.com/ksh93/ksh/commit/55dc80ce).
+This patch introduced a bug that caused interactive ksh to exit on Ctrl+C if SIGINT is ignored. This was worked around with a kludge in [55dc80ce](https://github.com/ksh93/ksh/commit/55dc80ce). Later, I figured out that the kludge was only needed because the Red Hat patch failed to delete the siglongjmp() call after the killpg(), which causes incorrect behaviour if SIGINT is ignored. Properly fixed at last in [14aaf914](https://github.com/ksh93/ksh/commit/14aaf914).
 
 ----
 
