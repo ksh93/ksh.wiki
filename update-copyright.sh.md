@@ -2,7 +2,7 @@
 
 This script helps maintain proper copyright attribution in the ksh 93u+m code base. It:
 
-1. Updates the COPYRIGHT file with all the contributors to ksh 93u+m since the reboot, based on the commit history. The authors are sorted by number of commits in descending order and inserted under the first CONTRIBUTORS header in that file.
+1. Updates the COPYRIGHT file with all the contributors to ksh 93u+m since the reboot, based on the commit history. The authors are sorted by number of commits in descending order and inserted under the first CONTRIBUTORS header in that file. Authors already listed there but who have no commits are sorted at the bottom.
 2. Updates the ksh 93u+m `(c) YEAR-YEAR Contributors to ksh 93u+m` notices in the copyright headers and `--about` messages. The second year is updated to the current year.
 3. Adds any missing contributors to each file to that file's copyright header based on that file's commit history.
 
@@ -57,23 +57,41 @@ function centre_line
 
 [[ -d .git ]] || error_out "run this from the ksh 93u+m git repo's main directory"
 
+git_branch=$(git branch --show-current)
+[[ -n $git_branch ]] || error_out "could not get current git branch"
 current_year=$(date +%Y)
 [[ $current_year =~ ^[0-9]{4}$ ]] || error_out "could not get current year"
 first_commit=$(git log --since="$current_year-01-01 00:00 UTC" --pretty=format:'%H' | tail -n1)
-[[ $first_commit =~ ^[0-9a-f]{40}$ ]] || error_out "could not get first commit"
+[[ $first_commit =~ ^[0-9a-f]{40}$ ]] || error_out "could not get the first commit of $current_year" 
 current_commit=$(git log -1 --pretty=format:'%H')
-[[ $current_commit =~ ^[0-9a-f]{40}$ ]] || error_out "could not get current commit"
+[[ $current_commit =~ ^[0-9a-f]{40}$ ]] || error_out "could not get current commit" 
 
-# get author/email associations from log, overriding a few
+# get author/email associations from log, then override them with those specified in COPYRIGHT
 typeset -A email
-git log reboot..dev '--pretty=tformat:%ae %an' | while IFS=' ' read e n; do
+git log reboot..$git_branch '--pretty=tformat:%ae %an' | while IFS=' ' read e n; do
 	fix_authorname n
 	email[$n]=$e
 done
-email['Anuradha Weeraman']=anuradha@debian.org
-email['Lev Kujawski']=int21h@mailbox.org
-email['K. Eugene Carlson']=kvngncrlsn@gmail.com
-email['Vincent Mihalkovic']=vmihalko@redhat.com
+set_email=$(awk '{
+	if(!state && $0 ~ /CONTRIBUTORS/)
+		state=1;
+	else if(state==1)
+	{
+		spacingline=$0;
+		state=2;
+	}
+	else if(state==2)
+	{
+		if($0==spacingline)
+			exit;
+		sub(/^#[[:blank:]]*/, "email['\''");
+		sub(/ </, "'\'']='\''");
+		sub(/>.*/, "'\''");
+		print;
+	}
+}' COPYRIGHT) || exit
+eval "$set_email" || exit
+unset set_email
 
 tmpfile=${TMPDIR:-/tmp}/update-copyright-years.${$}${RANDOM}
 trap 'exec rm -f $tmpfile' EXIT
@@ -82,21 +100,47 @@ trap 'exec rm -f $tmpfile' EXIT
 # get all the authors from the git log, sorted by number of commits in descending order
 # (awk cannot portably pass strings with newlines via -v options, so pass as an env var)
 export contributors=$(
-	git log reboot..dev '--pretty=tformat:%an' | while read n; do
+	{
+		git log reboot..$git_branch '--pretty=tformat:%an'
+		printf '%s\n' "${!email[@]}" # keep existing names from COPYRIGHT even if they have no commits
+	} | while read n; do
 		fix_authorname n
 		print -r $n
 	done | sort | uniq -c | sort -rn | while IFS=' ' read throwaway_number name; do
-		c="$name <${email[$name]}>"
+		c="$name <${email[$name]:-no@email.invalid}>"
 		centre_line c
 		print -r "#${c}#"
 	done
 )
-awk '{
-	if(!state) { print; if($0 ~ /CONTRIBUTORS/) state=1; }
-	else if(state==1) { print; spacingline=$0; state=2; }
-	else if(state==2) { print ENVIRON["contributors"]; state=3; }
-	else if(state==3) { if($0==spacingline) { print; state=4; } }
-	else print;
+awk -v "current_year=$current_year" '{
+	if(!state)
+	{
+		sub(/2020-.... Contributors to ksh 93u\+m/, "2020-" current_year " Contributors to ksh 93u+m");
+		print;
+		if($0 ~ /CONTRIBUTORS/)
+			state=1;
+	}
+	else if(state==1)
+	{
+		print;
+		spacingline=$0;
+		state=2;
+	}
+	else if(state==2)
+	{
+		print ENVIRON["contributors"];
+		state=3;
+	}
+	else if(state==3)
+	{
+		if($0==spacingline)
+		{
+			print;
+			state=4;
+		}
+	}
+	else
+		print;
 }' COPYRIGHT >|$tmpfile
 unset contributors
 update_file COPYRIGHT
@@ -132,10 +176,11 @@ do
 				sedscript=${sedscript:-"$alineno { "}$'a\\\n'${cc}${aline}${cc}$'\n'
 			fi
 		done
-		[[ -n $sedscript ]] && sedscript+=$'}\n'
+		[[ -n $sedscript ]] && sedscript+='}'
 	fi
-	# add sed command to update copyright line
-	sedscript+="/(c) [0-9]\{4\}-[0-9]\{4\} Contributors to ksh 93u+m/ s/-[0-9]\{4\}/-$current_year/"
+	# add sed commands to update copyright line
+	sedscript+=$'\n'"/(c) [0-9]\{4\}-[0-9]\{4\} Contributors to ksh 93u+m/ s/-[0-9]\{4\}/-$current_year/"
+	sedscript+=$'\n'"/$current_year/ ! s/   Copyright (c) \([0-9]\{4\}\) Contributors to ksh 93u+m  /Copyright (c) \1-$current_year Contributors to ksh 93u+m/"
 	# update the file if the sed script makes a difference
 	sed "$sedscript" $file >|$tmpfile || exit
 	update_file $file
