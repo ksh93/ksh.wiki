@@ -62,9 +62,9 @@ git_branch=$(git branch --show-current)
 current_year=$(date +%Y)
 [[ $current_year =~ ^[0-9]{4}$ ]] || error_out "could not get current year"
 first_commit=$(git log --since="$current_year-01-01 00:00 UTC" --pretty=format:'%H' | tail -n1)
-[[ $first_commit =~ ^[0-9a-f]{40}$ ]] || error_out "could not get the first commit of $current_year" 
+[[ $first_commit =~ ^[0-9a-f]{40}$ ]] || error_out "could not get the first commit of $current_year"
 current_commit=$(git log -1 --pretty=format:'%H')
-[[ $current_commit =~ ^[0-9a-f]{40}$ ]] || error_out "could not get current commit" 
+[[ $current_commit =~ ^[0-9a-f]{40}$ ]] || error_out "could not get current commit"
 
 # get author/email associations from log, then override them with those specified in COPYRIGHT
 typeset -A email
@@ -112,7 +112,7 @@ export contributors=$(
 		print -r "#${c}#"
 	done
 )
-awk -v "current_year=$current_year" '{
+awk -v current_year=$current_year '{
 	if(!state)
 	{
 		sub(/2020-.... Contributors to ksh 93u\+m/, "2020-" current_year " Contributors to ksh 93u+m");
@@ -179,10 +179,17 @@ do
 		[[ -n $sedscript ]] && sedscript+='}'
 	fi
 	# add sed commands to update copyright line
-	sedscript+=$'\n'"/(c) [0-9]\{4\}-[0-9]\{4\} Contributors to ksh 93u+m/ s/-[0-9]\{4\}/-$current_year/"
-	sedscript+=$'\n'"/$current_year/ ! s/   Copyright (c) \([0-9]\{4\}\) Contributors to ksh 93u+m  /Copyright (c) \1-$current_year Contributors to ksh 93u+m/"
+	sedscript+=$'\n'"/${current_year}/ ! {"
+				# update all outdated (c) YYYY-YYYY
+	sedscript+=$'\n'"	s/\((c) [0-9]\{4\}-\)[0-9]\{4\}\( Contributors to ksh 93u+m\)/\1${current_year}\2/"
+				# update all outdated (c) YYYY to (c) YYYY-YYYY in copyright headers...
+	sedscript+=$'\n'"	s/   \(Copyright (c) [0-9]\{4\}\)\( Contributors to ksh 93u+m\)  /\1-${current_year}\2/"
+				# ...and in getopt usage/self-doc strings
+	sedscript+=$'\n'"	s/\(-copyright?[^-]*[0-9]\{4\}\)\( Contributors to ksh 93u+m\)/\1-${current_year}\2/"
+	sedscript+=$'\n'"}"
 	# update the file if the sed script makes a difference
 	sed "$sedscript" $file >|$tmpfile || exit
 	update_file $file
+done
 done
 ```
