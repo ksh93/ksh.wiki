@@ -191,5 +191,4 @@ do
 	sed "$sedscript" $file >|$tmpfile || exit
 	update_file $file
 done
-done
 ```
