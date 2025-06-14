@@ -48,10 +48,10 @@ APPLIED in [54c4e942](https://github.com/ksh93/ksh/commit/54c4e942)
 ~~APPLIED in [096f46ee](https://github.com/ksh93/ksh/commit/096f46ee),~~ ***REVERTED*** in [8c2d8e5f](https://github.com/ksh93/ksh/commit/8c2d8e5f) because it [causes a crash](https://github.com/ksh93/ksh/issues/180#issuecomment-780980442) and/or a regression.
  
 [110-CR7061011.patch](https://github.com/oracle/solaris-userland/blob/b834d8e72aac0314a77d2e7707e078221b2b6bbf/components/ksh93/patches/110-CR7061011.patch)    
-APPLIED in [3f150672](https://github.com/ksh93/ksh/commit/3f150672),~~ ***REVERTED*** as part of [970812e3](https://github.com/ksh93/ksh/commit/970812e3)    
+APPLIED in [3f150672](https://github.com/ksh93/ksh/commit/3f150672)    
     
 [115-CR6934836.patch](https://github.com/oracle/solaris-userland/blob/b834d8e72aac0314a77d2e7707e078221b2b6bbf/components/ksh93/patches/115-CR6934836.patch)    
-APPLIED in [bae02c39](https://github.com/ksh93/ksh/commit/bae02c39)
+~~APPLIED in [bae02c39](https://github.com/ksh93/ksh/commit/bae02c39),~~ ***REVERTED*** as part of [970812e3](https://github.com/ksh93/ksh/commit/970812e3)    
     
 [120-CR7089799.patch](https://github.com/oracle/solaris-userland/blob/b834d8e72aac0314a77d2e7707e078221b2b6bbf/components/ksh93/patches/120-CR7089799.patch)    
 *NOT APPLIED; see 100-CR6964621.patch (this appears to be a continuation of that).*    
