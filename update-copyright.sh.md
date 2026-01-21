@@ -62,7 +62,7 @@ git_branch=$(git branch --show-current)
 current_year=$(date +%Y)
 [[ $current_year =~ ^[0-9]{4}$ ]] || error_out "could not get current year"
 first_commit=$(git log --since="$current_year-01-01 00:00 UTC" --pretty=format:'%H' | tail -n1)
-[[ $first_commit =~ ^[0-9a-f]{40}$ ]] || error_out "could not get the first commit of $current_year"
+[[ $first_commit =~ ^[0-9a-f]{40}$ || $first_commit == '' ]] || error_out "could not get the first commit of $current_year"
 current_commit=$(git log -1 --pretty=format:'%H')
 [[ $current_commit =~ ^[0-9a-f]{40}$ ]] || error_out "could not get current commit"
 
@@ -146,7 +146,7 @@ unset contributors
 update_file COPYRIGHT
 
 # update headers in source files
-(git diff --name-only; git diff --name-only --cached; git diff-tree --name-only -r $first_commit..HEAD) \
+(git diff --name-only; git diff --name-only --cached; [[ -n $first_commit ]] && git diff-tree --name-only -r $first_commit..HEAD) \
 | while read -r file
 do
 	[[ -f $file ]] || continue
@@ -165,7 +165,7 @@ do
 		alineno=$(awk -v ere=$n '{ if($0 ~ ere) found++; else if(found) { print NR-1; exit; } }' "$file")
 		((alineno > 0)) || continue
 		# get authors, most frequent contributor first
-		git log $first_commit..HEAD --pretty=tformat:%an "$file" | sort | uniq -c | sort -rn \
+		[[ -n $first_commit ]] && git log $first_commit..HEAD --pretty=tformat:%an "$file" | sort | uniq -c | sort -rn \
 		| while IFS=' ' read -r throwaway_number name
 		do
 			fix_authorname name
