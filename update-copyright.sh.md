@@ -57,13 +57,13 @@ function centre_line
 
 [[ -d .git ]] || error_out "run this from the ksh 93u+m git repo's main directory"
 
-git_branch=$(git branch --show-current)
+git_branch=$(git branch --show-current) &&
 [[ -n $git_branch ]] || error_out "could not get current git branch"
-current_year=$(date +%Y)
+current_year=$(date +%Y) &&
 [[ $current_year =~ ^[0-9]{4}$ ]] || error_out "could not get current year"
-first_commit=$(git log --since="$current_year-01-01 00:00 UTC" --pretty=format:'%H' | tail -n1)
+first_commit=$(git log --since="$current_year-01-01 00:00 UTC" --pretty=format:'%H' | tail -n1) &&
 [[ $first_commit =~ ^[0-9a-f]{40}$ || $first_commit == '' ]] || error_out "could not get the first commit of $current_year"
-current_commit=$(git log -1 --pretty=format:'%H')
+current_commit=$(git log -1 --pretty=format:'%H') &&
 [[ $current_commit =~ ^[0-9a-f]{40}$ ]] || error_out "could not get current commit"
 
 # get author/email associations from log, then override them with those specified in COPYRIGHT
