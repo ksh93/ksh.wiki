@@ -98,7 +98,7 @@ DONE: [bd283959](https://github.com/ksh93/ksh/commit/bd283959)
     
 public bug: https://bugzilla.redhat.com/1247383    
 patched by (patch of patch): https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-trapcom.patch    
-DUPE: [6193c6a3](https://github.com/ksh93/ksh/commit/6193c6a3), [a5d38b1d](https://github.com/ksh93/ksh/commit/a5d38b1d)
+DUPE: ~~[6193c6a3](https://github.com/ksh93/ksh/commit/6193c6a3)~~, [a5d38b1d](https://github.com/ksh93/ksh/commit/a5d38b1d); fixed off-by-one in [3aee10d7](https://github.com/ksh93/ksh/commit/3aee10d7); REVERTED and new fix added: [a0a56a43](https://github.com/ksh93/ksh/commit/a0a56a43)
 
 ----
 
@@ -135,7 +135,7 @@ DUPE: [f7c3565f](https://github.com/ksh93/ksh/commit/f7c3565f)
     
 public bug: https://bugzilla.redhat.com/1117404    
 patched by: https://src.fedoraproject.org/rpms/ksh/blob/642af4d6/f/ksh-20120801-trapcom.patch    
-DONE: [6193c6a3](https://github.com/ksh93/ksh/commit/6193c6a3), [a5d38b1d](https://github.com/ksh93/ksh/commit/a5d38b1d); fixed off-by-one in [3aee10d7](https://github.com/ksh93/ksh/commit/3aee10d7)
+DONE: ~~[6193c6a3](https://github.com/ksh93/ksh/commit/6193c6a3)~~, [a5d38b1d](https://github.com/ksh93/ksh/commit/a5d38b1d); fixed off-by-one in [3aee10d7](https://github.com/ksh93/ksh/commit/3aee10d7); REVERTED and new fix added: [a0a56a43](https://github.com/ksh93/ksh/commit/a0a56a43)
 
 ----
 
