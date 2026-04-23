@@ -199,3 +199,7 @@ Not applicable and tagged as Solaris-specific.
 31073357 ksh93 returns wrong exit code for errors    
 Not applicable; 93u+m is the upstream for this one (thanks for the credit). Note that this does not fix what the comment claims it does; commands failed to run at all due to a job control-related race condition that this patch avoids.    
 
+[400-29444429.patch](https://github.com/oracle/solaris-userland/blob/e478b4811ad63557b06ca1f2eef139c2343ff0c1/components/ksh93/patches/400-29444429.patch)    
+29444429 ksh93 creates large /tmp file    
+APPLIED in [cf53abbf](https://github.com/ksh93/ksh/commit/cf53abbf056d419202c174da43c0c04bba0eb525)    
+REVERTED in [0af2293a](https://github.com/ksh93/ksh/commit/0af2293a1dcd349be272c6a836f162a731123aac); patch was incorrect and caused [#978](https://github.com/ksh93/ksh/issues/978); the effective part was obsoleted by [dfb699b5](https://github.com/ksh93/ksh/commit/dfb699b5) and [2e000c96]((https://github.com/ksh93/ksh/commit/2e000c96)
