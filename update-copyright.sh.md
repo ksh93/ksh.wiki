@@ -1,5 +1,3 @@
-## update-copyright.sh ##
-
 This script helps maintain proper copyright attribution in the ksh 93u+m code base. It:
 
 1. Updates the COPYRIGHT file with all the contributors to ksh 93u+m since the reboot, based on the commit history. The authors are sorted by number of commits in descending order and inserted under the first CONTRIBUTORS header in that file. Authors already listed there but who have no commits are sorted at the bottom.
