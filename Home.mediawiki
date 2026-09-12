@@ -6,6 +6,7 @@ This is a central place to keep documentation, tips and tricks, helper scripts, 
 * A channel is available on [[libera.chat|ircs://irc.libera.chat:6697/#ksh]] for discussion, development, support, and other topics relevant to the Korn shell language.
 
 === Helper scripts ===
+* [[ctags.sh]] – keep your [[ctags|https://en.wikipedia.org/wiki/Ctags]] file up to date; supports various implementations
 * [[update-copyright.sh]] – based on the commit history, updates the list of contributors in the COPYRIGHT file, as well as the ksh 93u+m contributors and copyright year in the headers of files changed since the new year
 
 === Upstreamed third-party ksh 93u+ patches ===
